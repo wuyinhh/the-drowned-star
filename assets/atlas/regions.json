@@ -1,0 +1,327 @@
+{
+  "B01": {
+    "height": 125,
+    "name": "裂钟寄居王",
+    "region": [
+      32,
+      13,
+      690,
+      579
+    ],
+    "sheet": "assets/atlas/01_harbor.png",
+    "sprite": "assets/bosses/B01.png",
+    "width": 148
+  },
+  "B02": {
+    "height": 147,
+    "name": "引航者·塔鳗",
+    "region": [
+      832,
+      7,
+      656,
+      585
+    ],
+    "sheet": "assets/atlas/01_harbor.png",
+    "sprite": "assets/bosses/B02.png",
+    "width": 164
+  },
+  "B03": {
+    "height": 118,
+    "name": "盐冠掘母",
+    "region": [
+      78,
+      128,
+      637,
+      506
+    ],
+    "sheet": "assets/atlas/02_salt.png",
+    "sprite": "assets/bosses/B03.png",
+    "width": 148
+  },
+  "B04": {
+    "height": 156,
+    "name": "长明主教",
+    "region": [
+      878,
+      6,
+      515,
+      649
+    ],
+    "sheet": "assets/atlas/02_salt.png",
+    "sprite": "assets/bosses/B04.png",
+    "width": 125
+  },
+  "B05": {
+    "height": 140,
+    "name": "负林白鹿",
+    "region": [
+      83,
+      7,
+      522,
+      538
+    ],
+    "sheet": "assets/atlas/03_grove.png",
+    "sprite": "assets/bosses/B05.png",
+    "width": 136
+  },
+  "B06": {
+    "height": 119,
+    "name": "食月蛾后",
+    "region": [
+      721,
+      24,
+      805,
+      527
+    ],
+    "sheet": "assets/atlas/03_grove.png",
+    "sprite": "assets/bosses/B06.png",
+    "width": 180
+  },
+  "B07": {
+    "height": 132,
+    "name": "禁卷·无底页",
+    "region": [
+      28,
+      8,
+      696,
+      584
+    ],
+    "sheet": "assets/atlas/04_archive.png",
+    "sprite": "assets/bosses/B07.png",
+    "width": 156
+  },
+  "B08": {
+    "height": 132,
+    "name": "执笔狱鸮",
+    "region": [
+      863,
+      18,
+      648,
+      578
+    ],
+    "sheet": "assets/atlas/04_archive.png",
+    "sprite": "assets/bosses/B08.png",
+    "width": 148
+  },
+  "B09": {
+    "height": 148,
+    "name": "掌中饥渊",
+    "region": [
+      95,
+      9,
+      530,
+      584
+    ],
+    "sheet": "assets/atlas/05_eclipse.png",
+    "sprite": "assets/bosses/B09.png",
+    "width": 135
+  },
+  "B10": {
+    "height": 155,
+    "name": "沉星之主·乌晷",
+    "region": [
+      726,
+      5,
+      785,
+      616
+    ],
+    "sheet": "assets/atlas/05_eclipse.png",
+    "sprite": "assets/bosses/B10.png",
+    "width": 196
+  },
+  "M01": {
+    "height": 40,
+    "name": "钩尾虾",
+    "region": [
+      70,
+      745,
+      350,
+      241
+    ],
+    "sheet": "assets/atlas/01_harbor.png",
+    "sprite": "assets/enemies/M01.png",
+    "width": 56
+  },
+  "M02": {
+    "height": 52,
+    "name": "潜盔水母",
+    "region": [
+      656,
+      714,
+      203,
+      293
+    ],
+    "sheet": "assets/atlas/01_harbor.png",
+    "sprite": "assets/enemies/M02.png",
+    "width": 37
+  },
+  "M03": {
+    "height": 42,
+    "name": "噬珠贝",
+    "region": [
+      1103,
+      745,
+      306,
+      242
+    ],
+    "sheet": "assets/atlas/01_harbor.png",
+    "sprite": "assets/enemies/M03.png",
+    "width": 52
+  },
+  "M04": {
+    "height": 38,
+    "name": "晶背蜱",
+    "region": [
+      105,
+      767,
+      297,
+      227
+    ],
+    "sheet": "assets/atlas/02_salt.png",
+    "sprite": "assets/enemies/M04.png",
+    "width": 48
+  },
+  "M05": {
+    "height": 38,
+    "name": "引信蝠",
+    "region": [
+      515,
+      752,
+      456,
+      231
+    ],
+    "sheet": "assets/atlas/02_salt.png",
+    "sprite": "assets/enemies/M05.png",
+    "width": 72
+  },
+  "M06": {
+    "height": 38,
+    "name": "烛涎蜗",
+    "region": [
+      1093,
+      763,
+      350,
+      232
+    ],
+    "sheet": "assets/atlas/02_salt.png",
+    "sprite": "assets/enemies/M06.png",
+    "width": 56
+  },
+  "M07": {
+    "height": 47,
+    "name": "伞背蟾",
+    "region": [
+      136,
+      738,
+      277,
+      251
+    ],
+    "sheet": "assets/atlas/03_grove.png",
+    "sprite": "assets/enemies/M07.png",
+    "width": 52
+  },
+  "M08": {
+    "height": 52,
+    "name": "独瞳风籽",
+    "region": [
+      655,
+      713,
+      193,
+      282
+    ],
+    "sheet": "assets/atlas/03_grove.png",
+    "sprite": "assets/enemies/M08.png",
+    "width": 37
+  },
+  "M09": {
+    "height": 47,
+    "name": "裂萼猎犬",
+    "region": [
+      1038,
+      726,
+      433,
+      261
+    ],
+    "sheet": "assets/atlas/03_grove.png",
+    "sprite": "assets/enemies/M09.png",
+    "width": 76
+  },
+  "M10": {
+    "height": 31,
+    "name": "折页鳐",
+    "region": [
+      67,
+      795,
+      449,
+      179
+    ],
+    "sheet": "assets/atlas/04_archive.png",
+    "sprite": "assets/enemies/M10.png",
+    "width": 72
+  },
+  "M11": {
+    "height": 49,
+    "name": "墨足瓶",
+    "region": [
+      602,
+      726,
+      295,
+      274
+    ],
+    "sheet": "assets/atlas/04_archive.png",
+    "sprite": "assets/enemies/M11.png",
+    "width": 52
+  },
+  "M12": {
+    "height": 31,
+    "name": "百足钥",
+    "region": [
+      1039,
+      818,
+      417,
+      178
+    ],
+    "sheet": "assets/atlas/04_archive.png",
+    "sprite": "assets/enemies/M12.png",
+    "width": 68
+  },
+  "M13": {
+    "height": 37,
+    "name": "泪面蛛",
+    "region": [
+      94,
+      785,
+      356,
+      208
+    ],
+    "sheet": "assets/atlas/05_eclipse.png",
+    "sprite": "assets/enemies/M13.png",
+    "width": 60
+  },
+  "M14": {
+    "height": 44,
+    "name": "环星幼体",
+    "region": [
+      632,
+      749,
+      232,
+      243
+    ],
+    "sheet": "assets/atlas/05_eclipse.png",
+    "sprite": "assets/enemies/M14.png",
+    "width": 42
+  },
+  "M15": {
+    "height": 44,
+    "name": "诱星骨鮟",
+    "region": [
+      1008,
+      755,
+      461,
+      241
+    ],
+    "sheet": "assets/atlas/05_eclipse.png",
+    "sprite": "assets/enemies/M15.png",
+    "width": 80
+  }
+}

@@ -1,0 +1,28 @@
+# Godot editor cache, local export credentials and build output
+.godot/
+.import/
+.mono/
+export_credentials.cfg
+/export/
+/build/
+/builds/
+*.pck
+*.log
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.keystore
+*.jks
+
+# Local editor and OS state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.tmp
